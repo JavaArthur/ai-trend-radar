@@ -1,0 +1,14 @@
+{
+  "repository": "AgentPhone-AI/skills",
+  "branch": "main",
+  "checkedAt": "2026-12-22T06:56:30.055Z",
+  "files": [
+    {
+      "language": "en",
+      "path": "README.md",
+      "markdown": "# AgentPhone for Claude Code\n\nGive your AI agents phone numbers, SMS, and voice calls — right from Claude Code.\n\n## Setup\n\n1. Install the skill:\n   ```bash\n   npx skills.sh install agentphone\n   ```\n\n2. Authenticate. Two options:\n   - **MCP (recommended):** the skill connects to the hosted server at `https://mcp.agentphone.ai/mcp` and you sign in through your browser (OAuth) — no key to paste.\n   - **API key:** `export AGENTPHONE_API_KEY=your_key_here` (get one at [agentphone.ai](https://agentphone.ai)). Used for the REST path and scripted MCP use.\n\n3. Start using it:\n   ```\n   /agentphone create an agent called My Assistant and buy it a phone number\n   ```\n\n## What it can do\n\n- Create and manage AI voice agents\n- Buy and manage phone numbers\n- Make AI-powered outbound calls\n- Read SMS conversations and messages\n- Be told when a reply arrives, without polling for it\n- Set up webhooks for inbound events\n- Check account usage and limits\n- List available voices for agents\n\n## How it works\n\nThis skill connects Claude Code to the [AgentPhone API](https://agentphone.ai) via MCP. Your agents can make and receive phone calls, send and read SMS messages, and handle inbound communication through webhooks.\n\n## Structure\n\n```\nSKILL.md              # Entry point: onboarding, quick start, capabilities\nreferences/\n  rest-api.md         # Complete REST API reference (every HTTP endpoint)\n  mcp-tools.md        # The 28 MCP tools\n.mcp.json             # Hosted MCP server config\n```\n\n## License\n\nMIT\n",
+      "sha": "2b9223d02b18ebd57a3840fc0eff141f37f728e8",
+      "fetchedAt": "2026-12-22T06:56:30.055Z"
+    }
+  ]
+}
